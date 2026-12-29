@@ -8,3 +8,10 @@
 BUILD-PROVENANCE.json
 latest.json
 SHA256SUMS.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
